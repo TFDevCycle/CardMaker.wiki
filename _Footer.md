@@ -1,1 +1,1 @@
-Author DevCycle
+Thank you
