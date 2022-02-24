@@ -1,14 +1,14 @@
 # Monsters
-|Dragon of Hell|Guard of Hell|
-|--|--|
-|![](https://github.com/TFDevCycle/CardMaker/blob/d70f6e3087fdc0e88a45e6286e36c519c37b0a7b/output/UndeathUnderworld/Dragon_of_Hell.png)|![](https://github.com/TFDevCycle/CardMaker/blob/d70f6e3087fdc0e88a45e6286e36c519c37b0a7b/output/UndeathUnderworld/Guard_of_Hell.png)|
+|Dragon of Hell|Guard of Hell|Hell Golem|Hell Beast|
+|--|--|--|--|
+|![](https://github.com/TFDevCycle/CardMaker/blob/f9dacbe641be15de8c2bb235ef11401d9cc64a7f/output/UndeathUnderworld/Dragon_of_Hell.png)|![](https://github.com/TFDevCycle/CardMaker/blob/f9dacbe641be15de8c2bb235ef11401d9cc64a7f/output/UndeathUnderworld/Guard_of_Hell.png)|![](https://github.com/TFDevCycle/CardMaker/blob/eb4bb34b82b5e9a1111c9fcd246d7a77ac87dc4b/output/UndeathUnderworld/Hell_Golem.png)|![](https://github.com/TFDevCycle/CardMaker/blob/eb4bb34b82b5e9a1111c9fcd246d7a77ac87dc4b/output/UndeathUnderworld/Hell_Beast.png)|
 
 
 # Spells
 |Ultimate Black Hole|
 |--|
-|![](https://github.com/TFDevCycle/CardMaker/blob/d70f6e3087fdc0e88a45e6286e36c519c37b0a7b/output/UndeathUnderworld/Ultimate_Black_Hole.png)|
+|![](https://github.com/TFDevCycle/CardMaker/blob/eb4bb34b82b5e9a1111c9fcd246d7a77ac87dc4b/output/UndeathUnderworld/Ultimate_Black_Hole.png)|
 # Traps
-|Undeath Yugi|
-|--|
-|![](https://github.com/TFDevCycle/CardMaker/blob/d70f6e3087fdc0e88a45e6286e36c519c37b0a7b/output/UndeathUnderworld/Undeath_Yugi.png)|
+|Undeath Yugi|Dark Wolf Ritual|
+|--|--|
+|![](https://github.com/TFDevCycle/CardMaker/blob/eb4bb34b82b5e9a1111c9fcd246d7a77ac87dc4b/output/UndeathUnderworld/Undeath_Yugi.png)|![](https://github.com/TFDevCycle/CardMaker/blob/eb4bb34b82b5e9a1111c9fcd246d7a77ac87dc4b/output/UndeathUnderworld/Dark_Wolf_Ritual.png)|
